@@ -1,0 +1,9 @@
+Add a new static method to the Character class: Character.isValidClassLevelAllocation(int[], boolean).
+It validates the array against the enum count, checks individual and total level limits,
+rejects empty allocations, and applies the multiclass rule.
+
+Returns false if:
+- the class level is null or its length is different than the number of classes defined in the enum.
+- each class level is less than 0 or greater than 20. It also checks that each class level is within the allowed range (e.g., 0 to 20)
+- the total character level does exceed a maximum limit 20.
+otherwise it returns true if multiclassing is allowed or if the allocation is valid for a single class (i.e., only one class has a level greater than 0).
